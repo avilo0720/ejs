@@ -1,0 +1,32 @@
+<%- include('partials/layout-head', { title: 'Dashboard' }) %>
+  <div class="dashboardUi">
+    <div class="dashboardUi__header">
+      <h1>Overview</h1>
+    </div>
+    <div class="dashboardUi__main">
+      <div class="dashboardUi__main__items">
+        <img src="/assets/images/Cancel.svg" alt="Cancel Item" />
+        <p class="dashboardUi__notAvailable" id="dashboardProducts">0</p>
+        <p>Number of Products</p>
+      </div>
+
+      <div class="dashboardUi__main__items">
+        <img src="/assets/images/Quantity.svg" alt="quantity" />
+        <p class="dashboardUi__quantity" id="dashboardQty">0</p>
+        <p>Total Quantity</p>
+      </div>
+
+      <div class="dashboardUi__main__items">
+        <img src="/assets/images/Sales.svg" alt="salesItem" />
+        <p class="dashboardUi__sales" id="dashboardSales">$0</p>
+        <p>Total Value in Hand</p>
+      </div>
+
+      <div class="dashboardUi__main__items">
+        <img src="/assets/images/Categoriescolor.svg" alt="category" />
+        <p class="dashboardUi__notAvailable" id="dashboardCategories">0</p>
+        <p>Total Categories</p>
+      </div>
+    </div>
+  </div>
+<%- include('partials/layout-foot') %>
